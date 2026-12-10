@@ -3,9 +3,7 @@ import "./location.css";
 const Location = () => {
   const address = "Radaeli Eventos"; // alterar o endereço, NECESSáRIO passar o número.
 
-  const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    address
-  )}`;
+
 
   return (
     <section className="location">
