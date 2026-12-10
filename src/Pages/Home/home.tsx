@@ -59,7 +59,7 @@ export default function HomePage() {
 
     const abrirWhatsApp = () => {
         const numero = "5516997179656";
-        const mensagem = "Olá!Gostaria de confirmara presença no casamento da Thais e do Jose .";
+        const mensagem = "Olá! Gostaria de confirmar minha presença no casamento da Thaís e do José Henrique.";
 
         const link = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
 
