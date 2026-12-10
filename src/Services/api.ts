@@ -1,8 +1,8 @@
 import axios from "axios";
 
 export const urlAPI = axios.create({
-    baseURL: "http://casamento.runasp.net/api"
+    baseURL: "https://casamento.runasp.net/api"
 });
 export const urlAPIMERCADOPAGO = axios.create({
-    baseURL: "http://casamento.runasp.net/api/Payments/"
+    baseURL: "https://casamento.runasp.net/api/Payments/"
 })
