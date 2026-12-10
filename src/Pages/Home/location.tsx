@@ -1,4 +1,4 @@
-import "./location.css";
+
 
 const Location = () => {
   const address = "Radaeli Eventos"; // alterar o endereço, NECESSáRIO passar o número.

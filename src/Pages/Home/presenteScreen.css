@@ -307,14 +307,13 @@
     justify-content: center;
     text-align: center;
 }
-.title-presents h5{
-     display: block;
+.title-presents h5 {
+    display: block;
     font-family: 'Manrope', sans-serif;
     font-weight: 800;
-    font-size: var(120px);
     letter-spacing: clamp(1.5px, 0.3vw, 3px);
     color: #4a6b50;
-}   
+}
 .title-presents h2{
 
     font-family: 'Cormorant Garamond', serif;
