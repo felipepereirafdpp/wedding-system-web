@@ -137,7 +137,7 @@ export default function HomePage() {
                                     ESPERAMOS CELEBRAR COM VOCÊ
                                 </span>
                                 <span className="titleEventsDeadline">
-                                    CONFIRME SUA PRESENÇA ATÉ 20 DE NOVEMBRO
+                                    CONFIRME SUA PRESENÇA ATÉ 13 DE MARÇO
                                 </span>
                             </h2>
                             <p className="description">
