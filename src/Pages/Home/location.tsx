@@ -30,7 +30,7 @@ const Location = () => {
           </div>
           <div className="location-info-text">
             <span>Horário</span>
-            <p>12:00 · até Anoitecer</p>
+            <p>12:00 · 18:00</p>
           </div>
         </div>
 
@@ -54,8 +54,8 @@ const Location = () => {
             </svg>
           </div>
           <div className="location-info-text">
-            <span>Traje</span>
-            <p>Traje Dress Code/Esporte Fino</p>
+            <span>DRESS CODE</span>
+            <p>Esporte Fino</p>
           </div>
         </div>
       </div>
