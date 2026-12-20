@@ -299,7 +299,7 @@
     }
 }
 .title-presents{
-    height: 120px;
+    height: 130px;
     gap: 15px;
     display: flex;
     flex-direction: column;
@@ -312,6 +312,7 @@
     font-family: 'Manrope', sans-serif;
     font-weight: 800;
     letter-spacing: clamp(1.5px, 0.3vw, 3px);
+    font-size: 15px;
     color: #4a6b50;
 }
 .title-presents h2{
@@ -321,5 +322,237 @@
      font-size: calc(var(--fs-h3) * 1);
      color: #1a251b;
      line-height: 1.3;
+     font-size: 22px;
     letter-spacing: 0.3px;
+}
+/* ========================= */
+/*        INDISPONÍVEL       */
+/* ========================= */
+
+.cardImagem {
+    position: relative;
+}
+
+/* card com borda tracejada e fundo suave */
+.cardPresente.indisponivel {
+    background: #fbfbf9;
+    border: 1px dashed #d5d9d0;
+}
+
+.cardPresente.indisponivel:hover {
+    border-color: #d5d9d0;
+    box-shadow: none;
+}
+
+/* foto apagada */
+.cardPresente.indisponivel .cardImagem img {
+    filter: grayscale(0.9) brightness(1.05);
+    opacity: 0.5;
+}
+
+/* texto apagado */
+.cardPresente.indisponivel .cardInfo h3 {
+    color: #8b9188;
+}
+
+.cardPresente.indisponivel .preco {
+    color: #a9aea5;
+    text-decoration: line-through;
+    text-decoration-thickness: 1px;
+}
+
+/* selo no canto da foto */
+.selo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px 6px 10px;
+
+    background: #ffffff;
+    color: #4a6b50;
+    border: 1px solid #cfe0d2;
+    border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(26, 37, 27, 0.1);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* etiqueta no lugar do botão */
+.statusIndisponivel {
+    margin-top: auto;
+    width: 100%;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 4px;
+    background: #f0f1ed;
+    color: #8b9188;
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: default;
+    user-select: none;
+}
+
+@media (max-width: 640px) {
+    .selo {
+        top: 6px;
+        left: 6px;
+        padding: 5px 9px 5px 8px;
+        font-size: 9px;
+        letter-spacing: 0.08em;
+    }
+
+    .statusIndisponivel {
+        height: 38px;
+        font-size: 11px;
+        letter-spacing: 0.12em;
+    }
+}
+/* ========================= */
+/*         CARD PIX          */
+/* ========================= */
+
+.pixWrapper {
+    width: 100%;
+    display: flex;
+    margin-bottom: 24px;
+}
+
+.pixWrapper .cardPix {
+    flex: 1 1 100%;
+    max-width: none;
+}
+
+/* sem altura fixa: o SVG define a altura pela largura */
+.pixWrapper .cardPix .cardImagem {
+    aspect-ratio: auto;
+    height: auto;
+    background: transparent;
+}
+
+.pixSvg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.pixSvgCompact {
+    display: none;
+}
+
+.pixWrapper .cardPix .cardInfo {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.pixWrapper .cardPix .cardInfo h3 {
+    min-height: auto;
+    margin-bottom: 8px;
+}
+
+.btnPresentear.copiado {
+    background: #4a6b50;
+    color: #ffffff;
+}
+
+@media (max-width: 640px) {
+    .pixWrapper {
+        margin-bottom: 12px;
+    }
+
+    .pixSvgWide {
+        display: none;
+    }
+
+    .pixSvgCompact {
+        display: block;
+    }
+
+    .pixWrapper .cardPix .cardInfo h3 {
+        font-size: 16px;
+        margin-bottom: 6px;
+    }
+}   
+/* ========================= */
+/*         PAGINAÇÃO         */
+/* ========================= */
+
+.paginacao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 48px;
+}
+
+.pagBtn {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    border: 1px solid #e3e8df;
+    border-radius: 4px;
+    color: #4a6b50;
+
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-variant-numeric: lining-nums;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: background 0.3s, color 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+/* hover: igual ao card (borda verde clara) */
+.pagBtn:hover:not(:disabled):not(.ativo) {
+    border-color: #8fb597;
+    box-shadow: 0 10px 30px rgba(26, 37, 27, 0.08);
+}
+
+/* página atual: igual ao botão Presentear preenchido */
+.pagBtn.ativo {
+    background: #4a6b50;
+    border-color: #4a6b50;
+    color: #ffffff;
+    cursor: default;
+}
+
+.pagBtn:disabled {
+    color: #c3c8bf;
+    border-color: #eef0ec;
+    cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+    .paginacao {
+        gap: 6px;
+        margin-top: 32px;
+    }
+
+    .pagBtn {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
 }
