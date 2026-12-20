@@ -3,5 +3,6 @@ export interface IPresents{
     namePresent: string ;
     pricePresent: number;
     descriptionPresent: string;
+    available: boolean;
     urlFoto: string;
 }

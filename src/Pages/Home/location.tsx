@@ -30,7 +30,7 @@ const Location = () => {
           </div>
           <div className="location-info-text">
             <span>Horário</span>
-            <p>12:00 · 18:00</p>
+            <p>12:00</p>
           </div>
         </div>
 
