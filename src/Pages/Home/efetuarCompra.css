@@ -232,3 +232,36 @@
 @keyframes girar {
     to { transform: rotate(360deg); }
 }
+/* ===== CORREÇÃO: título por cima da imagem no celular =====
+   Cole no FINAL do CSS da tela de detalhe */
+@media (max-width: 800px) {
+    /* coluna simples no lugar do grid */
+    .box-detalhe-produto {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        align-self: flex-start;
+        box-sizing: border-box;
+    }
+
+    /* a altura do quadro passa a vir da própria imagem */
+    .detalheImagem {
+        display: block;
+        flex-shrink: 0;
+        box-sizing: border-box;
+        aspect-ratio: auto;
+        height: auto;
+    }
+
+    .detalheImagem img {
+        width: 100%;
+        height: auto;
+        max-height: 60vh;
+        object-fit: contain;
+    }
+
+    .detalheInfo h1 {
+        font-size: 30px;
+        line-height: 1.15;
+    }
+}
