@@ -9,7 +9,7 @@ import FuncoesTela from "../../Hooks/Presents/usePresents";
 import PixBanner from "../../Components/PixBanner/pixBanner";
 
 const CHAVE_PIX = "josehenriquecavichioli@gmail.com";
-const POR_PAGINA = 15;
+const POR_PAGINA = 16;
 
 
 export default function PresenteScreen() {
